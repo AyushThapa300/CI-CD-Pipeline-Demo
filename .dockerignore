@@ -1,0 +1,10 @@
+node_modules
+npm-debug.log
+.git
+.github
+tests
+coverage
+*.test.js
+.env
+.eslintrc.json
+README.md
